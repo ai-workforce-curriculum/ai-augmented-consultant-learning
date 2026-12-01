@@ -4,9 +4,11 @@
 > 🎓 Part of the free, open-source **AI Career Curriculum** ecosystem — [Infrastructure](https://github.com/ai-infra-curriculum) · [ML Engineering](https://github.com/ml-engineering-curriculum) · [AI Engineering](https://github.com/ai-engineering-curriculum) · [Governance](https://github.com/ai-governance-curriculum) · [Startup](https://github.com/ai-startup-curriculum) · [Workforce](https://github.com/ai-workforce-curriculum).
 <!-- /aicg:site-banner -->
 
-AI Transformation Lead (covered) is typically an in-house, multi-year role owning one company's AI change program.
+Client-facing consulting at level 30 with AI co-pilots embedded in every phase of the engagement — hypothesis-driven work, AI-augmented research and synthesis, number-verified modelling, Minto-standard deliverables, workshop design, client-side AI policy, and engagement-scoped change framing that hands off to the client's in-house transformation owner.
 
-> **Status**: scaffolded by `aicg org bootstrap-role`. The curriculum is not authored yet. Run `aicg org research` and `aicg org daily` to drive the autonomous fill-in loop.
+> **Scope:** this track is for external engagement-shaped advisors who deliver AI-augmented consulting work across clients. If you lead a client's in-house, multi-year AI change program, see [AI Enablement Lead](https://github.com/ai-workforce-curriculum/ai-enablement-lead-learning) (level 45, AI Workforce) or the in-house AI Transformation Lead track.
+
+> **Status**: curriculum plan published 2026-12-01. 12 planned modules (168 h) + 3 planned projects (120 h) = ~288 h — see [`CURRICULUM.md`](CURRICULUM.md) and [`.aicg/curriculum-plan.json`](.aicg/curriculum-plan.json). The requirements catalog is in `phase: "scaffold"` this cycle (live postings deferred — WebSearch / WebFetch were permission-gated); see [`JOB_REQUIREMENTS.md`](JOB_REQUIREMENTS.md). Lessons and projects will be drafted by subsequent autonomous content cycles (`aicg org daily`) once `aicg org research` attaches posting evidence.
 
 ## Layout
 
